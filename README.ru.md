@@ -1,6 +1,6 @@
-# Раскладка «Русская — мнемоническая» для Linux (RU-Mnemonic for m17n)
-
 [English](README.md) | [简体中文](README.zh-CN.md) | [Русский](README.ru.md)
+
+# Раскладка «Русская — мнемоническая» для Linux (RU-Mnemonic for m17n)
 
 ## О проекте
 
