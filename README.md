@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md) | [Русский](README.ru.md)
+
 # Russian Mnemonic Input Method for Linux (RU-Mnemonic for m17n)
 
 ## Project Overview
