@@ -1,0 +1,218 @@
+;; ru-mnemonic.mim -- Russian - Mnemonic Keyboard Layout for Linux
+
+(input-method ru mnemonic-ms)
+
+(description
+ "Russian Mnemonic input method for Linux, designed for users accustomed to the Microsoft Windows Russian - Mnemonic keyboard layout.")
+
+(title "RU-Mnemonic")
+
+(map
+ (trans
+ ;; == 1. Normal / Lowercase (normallower) ==
+ ("`" "ъ")
+ ("1" "1")
+ ("2" "2")
+ ("3" "3")
+ ("4" "4")
+ ("5" "5")
+ ("6" "6")
+ ("7" "7")
+ ("8" "8")
+ ("9" "9")
+ ("0" "0")
+ ("-" "-")
+ ("=" "=")
+
+ ("q" "я")
+ ("w" "ш")
+ ("e" "е")
+ ("r" "р")
+ ("t" "т")
+ ;; VK_Y: DeadKey (ы / я / э / ё / ю)
+ ("y" "ы")
+ ("u" "у")
+ ("i" "и")
+ ("o" "о")
+ ("p" "п")
+ ("[" "[")
+ ("]" "]")
+
+ ("a" "а")
+ ;; VK_S: DeadKey (с / щ / ш)
+ ("s" "с")
+ ("d" "д")
+ ("f" "ф")
+ ("g" "г")
+ ("h" "х")
+ ;; VK_J: DeadKey (й / я / э / ё / ю)
+ ("j" "й")
+ ("k" "к")
+ ("l" "л")
+ (";" ";")
+ ("'" "ь")
+ ("\\" "\\")
+
+ ("z" "з")
+ ("x" "ж")
+ ;; VK_C: DeadKey (ц / ч)
+ ("c" "ц")
+ ("v" "в")
+ ("b" "б")
+ ("n" "н")
+ ("m" "м")
+ ("," ",")
+ ("." ".")
+ ("/" "/")
+
+ ;; == 2. Shift (shiftlower) ==
+ ("~" "Ъ")
+ ("!" "!")
+ ("@" "\"")
+ ("#" "№")
+ ("$" ";")
+ ("%" "%")
+ ("^" ":")
+ ("&" "?")
+ ("*" "*")
+ ("(" "(")
+ (")" ")")
+ ("_" "_")
+ ("+" "+")
+
+ ("Q" "Я")
+ ("W" "Ш")
+ ("E" "Е")
+ ("R" "Р")
+ ("T" "Т")
+ ;; VK_Y (Shift): DeadKey (Ы / Я / Э / Ё / Ю)
+ ("Y" "Ы")
+ ("U" "У")
+ ("I" "И")
+ ("O" "О")
+ ("P" "П")
+ ("{" "{")
+ ("}" "}")
+
+ ("A" "А")
+ ;; VK_S (Shift): DeadKey (С / Щ / Ш)
+ ("S" "С")
+ ("D" "Д")
+ ("F" "Ф")
+ ("G" "Г")
+ ("H" "Х")
+ ;; VK_J (Shift): DeadKey (Й / Я / Э / Ё / Ю)
+ ("J" "Й")
+ ("K" "К")
+ ("L" "Л")
+ (":" ":")
+ ("\"" "Ь")
+ ("|" "/")
+
+ ("Z" "З")
+ ("X" "Ж")
+ ;; VK_C (Shift): DeadKey (Ц / Ч)
+ ("C" "Ц")
+ ("V" "В")
+ ("B" "Б")
+ ("N" "Н")
+ ("M" "М")
+ ("<" "<")
+ (">" ">")
+ ("?" "?")
+
+ ;; == 3. AltGr / Ctrl+Alt (ctrlaltlower / ctrlaltcaps) ==
+ ;; VK_OEM_3: DeadKey ¨
+ ((G-8) "₽")
+ ((G-') "’")
+
+ ;; == 4. DeadKey sequences from source popup() ==
+ ;; [VK_Y lowercase] Type y followed by {space/a/e/o/u}
+ ("y " "ы")
+ ("ya" "я")
+ ("ye" "э")
+ ("yo" "ё")
+ ("yu" "ю")
+
+ ;; [VK_Y uppercase] Type Y followed by {space/a/A/e/E/o/O/u/U}
+ ("Y " "Ы")
+ ("Ya" "Я")
+ ("YA" "Я")
+ ("Ye" "Э")
+ ("YE" "Э")
+ ("Yo" "Ё")
+ ("YO" "Ё")
+ ("Yu" "Ю")
+ ("YU" "Ю")
+
+ ;; [VK_S lowercase] s + {space/c/h}
+ ("s " "с")
+ ("sc" "щ")
+ ("sh" "ш")
+
+ ;; [VK_S uppercase] S + {space/c/C/h/H}
+ ("S " "С")
+ ("Sc" "Щ")
+ ("SC" "Щ")
+ ("Sh" "Ш")
+ ("SH" "Ш")
+
+ ;; [VK_J lowercase] j + {space/a/e/o/u}
+ ("j " "й")
+ ("ja" "я")
+ ("je" "э")
+ ("jo" "ё")
+ ("ju" "ю")
+
+ ;; [VK_J uppercase] J + {space/a/A/e/E/o/O/u/U}
+ ("J " "Й")
+ ("Ja" "Я")
+ ("JA" "Я")
+ ("Je" "Э")
+ ("JE" "Э")
+ ("Jo" "Ё")
+ ("JO" "Ё")
+ ("Ju" "Ю")
+ ("JU" "Ю")
+
+ ;; [VK_C lowercase] c + {space/h}
+ ("c " "ц")
+ ("ch" "ч")
+
+ ;; [VK_C uppercase] C + {space/h/H}
+ ("C " "Ц")
+ ("Ch" "Ч")
+ ("CH" "Ч")
+
+ ;; [VK_OEM_3 AltGr] AltGr+` + {space/a/A/b/B/c/C/e/E/g/G/i/I/o/O/s/S/u/U/w/W/y/Y/z/Z/`}
+ ;; [Double-tap = trigger followed by {space/a/A/b/B/c/C/e/E/g/G/i/I/o/O/s/S/u/U/w/W/y/Y/z/Z/=}]
+ ("== " "¨")
+ ("==a" "э")
+ ("==A" "Э")
+ ("==b" "ъ")
+ ("==B" "Ъ")
+ ("==c" "ч")
+ ("==C" "Ч")
+ ("==e" "ё")
+ ("==E" "Ё")
+ ("==g" "ѓ")
+ ("==G" "Ѓ")
+ ("==i" "ї")
+ ("==I" "Ї")
+ ("==o" "ё")
+ ("==O" "Ё")
+ ("==s" "ш")
+ ("==S" "Ш")
+ ("==u" "ю")
+ ("==U" "Ю")
+ ("==w" "щ")
+ ("==W" "Щ")
+ ("==y" "ў")
+ ("==Y" "Ў")
+ ("==z" "ж")
+ ("==Z" "Ж")
+ ("===" "`")))
+ 
+(state
+ (init
+  (trans)))
