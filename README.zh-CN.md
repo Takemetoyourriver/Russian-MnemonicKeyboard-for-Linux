@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md) | [Русский](README.ru.md)
+
 # 适用于 Linux 的俄语助记键输入法（RU-Mnemonic for m17n）
 
 ## 项目简介
